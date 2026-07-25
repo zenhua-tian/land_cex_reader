@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "land-cex-reader"
+version = "0.1.0"
+description = "直接读取蓝电 LAND .cex 电池测试数据（不依赖官方软件 GUI）"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+dependencies = ["pandas"]
+
+[project.scripts]
+land-cex-reader = "land_cex_reader.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

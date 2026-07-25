@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+build/
+dist/
+
+# 蓝电官方专有 DLL：无再分发授权，不上传。
+# 用户需从自己安装的 LAND 软件目录复制到 bin/。
+bin/LANDCex.dll
+
+# 编译产物：用 bridge/LandCexBridge.cs 一条命令即可重新编译
+bin/*.exe
+
+# 本地实验数据与测试产物（不公开）
+samples/
+output/
+analysis/
